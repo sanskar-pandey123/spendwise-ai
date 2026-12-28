@@ -1,49 +1,53 @@
 
+# SpendWise AI — Personal Finance Analytics
 
-SpendWise AI
+SpendWise AI is a personal expense tracking and financial analytics prototype designed to help users understand their spending habits, manage transactions, and explore budget recommendations.
 
+## Key Features
 
-1. Project Overview
-SpendWise AI is a smart personal expense tracking and financial management web application. It helps users record income and expenses, analyze spending habits, and manage their monthly budget efficiently.
+- Income and expense tracking
+- Transaction categorization
+- Interactive financial dashboard
+- Spending pattern analysis
+- Budget recommendations
+- Category-wise expense visualization
+- Responsive user interface
 
-2. Features
-User registration and login system
-Add income and expense records
-Categorize transactions
-Real-time balance calculation
-Monthly expense summary
-Category-wise reports
-AI-based spending analysis and budget suggestions
-Secure authentication and data storage
-Responsive dashboard design
+## Technology Stack
 
-3. Technologies Used
-React
-Angular
-CSS
-JavaScript
-Node.js 
-MongoDB 
-Python
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| TypeScript | Type-safe programming |
+| Tailwind CSS | User interface styling |
+| Recharts | Financial data visualization |
+| Vite | Development and build tooling |
+| Context API | Application state management |
 
-4. Purpose of the Project
-To help users manage personal finances effectively
-To provide insights into spending behavior
-To promote better budgeting habits
-To demonstrate full-stack development skills
+## Installation
 
-5. How to Run the Project
-Install required dependencies
-Configure database connection
-Start backend server
-Run frontend
-Open browser and access the application
+```bash
+git clone https://github.com/sanskarpandey42/spendwise-ai.git
+cd spendwise-ai
+npm install
+npm run dev
+```
 
-6. Future Improvements
-Advanced AI forecasting
-Financial goal tracking
-Export reports in PDF format
-Mobile app version
+## Current Implementation
 
-7. Author
------Sanskar pandey
+The current version uses simulated authentication and frontend-based financial analysis.
+
+## Future Enhancements
+
+- Python and FastAPI backend
+- Machine learning-based expense prediction
+- Intelligent transaction classification
+- Database integration
+- Secure user authentication
+- LLM-powered financial assistant
+
+## Developer
+
+**Sanskar Pandey**
+
+[LinkedIn](https://www.linkedin.com/in/sanskar42) | [Portfolio](https://sanskar-pandey.netlify.app)
